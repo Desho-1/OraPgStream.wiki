@@ -71,7 +71,7 @@ JOB_HISTORY
 PgApply.tar.gz
 install.sh
 </code></pre><p>Then execute:</p><pre><code class="language-bash">bash install.sh
-</code></pre><p>The installer requests the source database, target database, and migration schema and prepares the required configuration.</p><hr><h2>How can I reproduce the demonstration?</h2><p>Start with the [[Zero Downtime Migration Demo]] and follow the documented sequence:</p><pre><code class="language-text">Installation
+</code></pre><p>The installer requests the source database, target database, and migration schema and prepares the required configuration.</p><hr><h2>How can I reproduce the demonstration?</h2><p>Start with the [[OraPgStream Demo|https://www.linkedin.com/in/moustafa-hassan-ali]] and follow the documented sequence:</p><pre><code class="language-text">Installation
     ↓
 Configuration
     ↓
